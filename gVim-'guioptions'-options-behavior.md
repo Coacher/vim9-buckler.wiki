@@ -10,3 +10,4 @@
 | set guioptions=    |                               |                               |                            |
 
 See also: https://github.com/vim/vim/issues/19072
+See also: https://github.com/vim/vim/issues/19159
