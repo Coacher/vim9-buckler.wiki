@@ -5,7 +5,7 @@
 | set guioptions=P   | +                             | +                             | +                          |
 | set guioptions=aA  | *                             | *                             | *                          |
 | set guioptions=aP  | *, +                          | *, +                          | +                          |
-| set guioptions=AP  | +                             | +                             | *                          |
+| set guioptions=AP  | +                             | +                             | +                          |
 | set guioptions=aAP | *, +                          | *, +                          | *                          |
 | set guioptions=    |                               |                               |                            |
 
