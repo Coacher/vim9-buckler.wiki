@@ -4,9 +4,11 @@
 |--------------------|------------|------------|------------------|-----------------|
 | Yank*              | y          | "/*/+      | y                | (empty)         |
 | Delete*            | d          | "/*/+      | d                | (empty)/*/+     |
-| Visual paste*      | d          | "/*/+      | d                | (empty)/*/+     |
+| Visual paste*†     | d          | "/*/+      | d                | (empty)/*/+     |
 
 *: results are provided for `clipboard=/clipboard=unnamed/clipboard=unnamedplus` respectively
+
+†: "visual paste" means pasting over selected text in the Visual mode.
 
 Note: results for `clipboard=unnamedplus,unnamed` are identical to `clipboard=unnamedplus`
 
