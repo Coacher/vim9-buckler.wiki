@@ -23,6 +23,6 @@ Note: results for `clipboard=unnamedplus,unnamed` are identical to `clipboard=un
 
 Note: `v:operator` shows the previous operator or empty, not related to the event
 
-Note: `v:register` changes with clipboard=/clipboard=unnamed/clipboard=unnamedplus, not related to the event 
+Note: `v:register` changes with `clipboard=/clipboard=unnamed/clipboard=unnamedplus`, not related to the event 
 
 Note: modeless selection never triggers TextYankPost
