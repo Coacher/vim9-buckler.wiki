@@ -6,7 +6,7 @@
 | set guioptions=aA  | *                             | *                             | *                          |
 | set guioptions=aP  | *, +                          | *, +                          | +                          |
 | set guioptions=AP  | +                             | +                             | +                          |
-| set guioptions=aAP | *, +                          | *, +                          | *                          |
+| set guioptions=aAP | *, +                          | *, +                          | +                          |
 | set guioptions=    |                               |                               |                            |
 
 See also: https://github.com/vim/vim/issues/19072
