@@ -7,6 +7,6 @@
 | set clipboard=unnamedplus,unnamed | 0, unnamed, *, + | 1, unnamed, +  | 1, unnamed, +         | *, +            | *                  | *, +            |
 | set clipboard=                    | 0, unnamed       | 1, unnamed     | 1, unnamed            | *, +            | *                  | *, +            |
 
-†: "visual paste" means pasting text selected in the Visual mode.
+†: "visual paste" means pasting over selected text in the Visual mode.
 
 *: "select" means selecting text with mouse, not using the Select mode.
