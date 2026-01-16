@@ -6,9 +6,9 @@
 | Delete*            | d          | "/*/+      | d                | (empty)/*/+     |
 | Visual paste*      | d          | "/*/+      | d                | (empty)/*/+     |
 
-*: results are provided for clipboard=/clipboard=unnamed/clipboard=unnamedplus respectively
+*: results are provided for `clipboard=/clipboard=unnamed/clipboard=unnamedplus` respectively
 
-Note: results for clipboard=unnamedplus,unnamed are identical to clipboard=unnamedplus
+Note: results for `clipboard=unnamedplus,unnamed` are identical to `clipboard=unnamedplus`
 
 ## gVim selections
 
