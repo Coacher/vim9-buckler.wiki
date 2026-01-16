@@ -2,7 +2,7 @@
 |--------------------|-------------------------------|-------------------------------|----------------------------|
 | set guioptions=a   | *                             | *                             | *                          |
 | set guioptions=A   |                               |                               | *                          |
-| set guioptions=P   | +                             | +                             |                            |
+| set guioptions=P   | +                             | +                             | +                          |
 | set guioptions=aA  | *                             | *                             | *                          |
 | set guioptions=aP  | *, +                          | *, +                          | *                          |
 | set guioptions=AP  | +                             | +                             | *                          |
