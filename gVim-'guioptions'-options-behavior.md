@@ -12,3 +12,5 @@
 See also: https://github.com/vim/vim/issues/19072
 
 See also: https://github.com/vim/vim/issues/19159
+
+See also: https://github.com/vim/vim/issues/19187
