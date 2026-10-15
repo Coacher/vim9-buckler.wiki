@@ -1,10 +1,10 @@
 ## Vim operations
 
-|                    | v:operator | v:register | v:event.operator | v:event.regname |
-|--------------------|------------|------------|------------------|-----------------|
-| Yank*              | y          | "/*/+      | y                | (empty)         |
-| Delete*            | d          | "/*/+      | d                | (empty)/*/+     |
-| Visual paste†*     | d          | "/*/+      | d                | (empty)/*/+     |
+|                | v:operator | v:register | v:event.operator | v:event.regname |
+|----------------|------------|------------|------------------|-----------------|
+| Yank*          | y          | "/*/+      | y                | (empty)         |
+| Delete*        | d          | "/*/+      | d                | (empty)/*/+     |
+| Visual paste†* | d          | "/*/+      | d                | (empty)/*/+     |
 
 †: "visual paste" means pasting over selected text in the Visual mode.
 
@@ -20,8 +20,8 @@ Note: results for `clipboard=unnamedplus,unnamed` are identical to `clipboard=un
 | guioptions=aA  | y                | *               |
 | guioptions=P   | y                | +               |
 | guioptions=AP  | y                | +               |
-| guioptions=aP  | y                | * AND +         |
-| guioptions=aAP | y                | * AND +         |
+| guioptions=aP  | y                | +               |
+| guioptions=aAP | y                | +               |
 
 Note: `v:operator` shows the previous operator or empty, not related to the event
 
