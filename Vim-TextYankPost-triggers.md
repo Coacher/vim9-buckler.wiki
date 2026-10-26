@@ -62,7 +62,7 @@
 | unnamed             |            |            |                  |                 |                |        |              |
 | unnamedplus         |            |            |                  |                 |                |        |              |
 | unnamedplus,unnamed |            |            |                  |                 |                |        |              |
-|                     |            |            |                  |                 |                |        |              |
+| (empty)             |            |            |                  |                 |                |        |              |
 
 ## Select mode selection
 
@@ -73,4 +73,4 @@
 | unnamed             |            |            |                  |                 |                |        |              |
 | unnamedplus         |            |            |                  |                 |                |        |              |
 | unnamedplus,unnamed |            |            |                  |                 |                |        |              |
-|                     |            |            |                  |                 |                |        |              |
+| (empty)             |            |            |                  |                 |                |        |              |
